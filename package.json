@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "description": "Real-time 3D frosted-glass expressive character engine for WebGL2.",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "vite",

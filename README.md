@@ -124,4 +124,4 @@ docs/
 
 ## License
 
-Copyright Twinkling Reality. All rights reserved (`UNLICENSED`, internal repository).
+MIT License. See [LICENSE](LICENSE) for details.
